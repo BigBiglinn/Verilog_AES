@@ -1,0 +1,7 @@
+Running: xsim.dir/key_expansion_tb_behav/xsimk.exe -simmode gui -wdb key_expansion_tb_behav.wdb -simrunnum 0 -socket 59289
+Design successfully loaded
+Design Loading Memory Usage: 19496 KB (Peak: 19496 KB)
+Design Loading CPU Usage: 108 ms
+Simulation completed
+Simulation Memory Usage: 20860 KB (Peak: 20860 KB)
+Simulation CPU Usage: 171 ms

@@ -1,0 +1,20 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/aes_sbox.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aes_sbox
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/sub_bytes.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sub_bytes
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/shift_rows.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shift_rows
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/mix_columns.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mix_columns
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/round_key.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module round_key
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/rot_word.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rot_word
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/sub_word.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sub_word
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/rcon.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rcon
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sources_1/new/key_expansion.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module key_expansion
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado_files/AES_Encryption/AES_Encryption.srcs/sim_1/new/key_explansion_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module key_expansion_tb

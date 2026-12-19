@@ -1,7 +1,7 @@
 Vivado Simulator v2026.1
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot key_expansion_tb_behav xil_defaultlib.key_expansion_tb xil_defaultlib.glbl -log elaborate.log 
+Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot aes_decrypt_tb_behav xil_defaultlib.aes_decrypt_tb xil_defaultlib.glbl -log elaborate.log 
 INFO: [XSIM 43-3493] Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
@@ -10,11 +10,23 @@ Completed static elaboration
 Starting simulation data flow analysis
 Completed simulation data flow analysis
 Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.shift_rows
+Compiling module xil_defaultlib.inv_shift_rows
+Compiling module xil_defaultlib.mix_columns
+Compiling module xil_defaultlib.inv_mix_coloumns
 Compiling module xil_defaultlib.rot_word
 Compiling module xil_defaultlib.aes_sbox
 Compiling module xil_defaultlib.sub_word
 Compiling module xil_defaultlib.rcon
 Compiling module xil_defaultlib.key_expansion_default
-Compiling module xil_defaultlib.key_expansion_tb
+Compiling module xil_defaultlib.sub_bytes
+Compiling module xil_defaultlib.round_key
+Compiling module xil_defaultlib.aes_round
+Compiling module xil_defaultlib.aes_top_default
+Compiling module xil_defaultlib.inv_sbox
+Compiling module xil_defaultlib.inv_sub_bytes_default
+Compiling module xil_defaultlib.inv_aes_round
+Compiling module xil_defaultlib.aes_decrypt_top_default
+Compiling module xil_defaultlib.aes_decrypt_tb
 Compiling module xil_defaultlib.glbl
-Built simulation snapshot key_expansion_tb_behav
+Built simulation snapshot aes_decrypt_tb_behav
